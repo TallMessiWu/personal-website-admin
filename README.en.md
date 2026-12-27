@@ -1,4 +1,4 @@
-[![中文](https://img.shields.io/badge/语言-中文-red)](./README.md) ![English](https://img.shields.io/badge/Lang-English-blue) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![中文](https://img.shields.io/badge/语言-中文-red)](./README.md) ![English](https://img.shields.io/badge/Lang-English-blue) [![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](./LICENSE)
 
 # Personal Website Admin Dashboard
 
@@ -61,7 +61,7 @@ This project is a personal website admin dashboard and data management system bu
 ├── tsconfig.app.json            # Frontend app TS config
 ├── tsconfig.node.json           # Node-side TS config
 ├── vite.config.ts               # Vite build configuration
-└── LICENSE                      # MIT License
+└── LICENSE                      # MIT + NO CLAUDE (MITNC-1.0)
 ```
 
 ## ⚙️ Environment Requirements
@@ -96,4 +96,4 @@ The video processing features (high-bitrate compression, format transcoding, str
 
 ## 📄 License
 
-This project is open-sourced under the [MIT License](./LICENSE). Copyright (c) 2026 Junlin Wu (吴俊霖).
+This project is licensed under [MIT + NO CLAUDE (MITNC-1.0)](./LICENSE). Copyright (c) 2026 Junlin Wu (吴俊霖).

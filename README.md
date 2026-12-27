@@ -1,4 +1,4 @@
-![中文](https://img.shields.io/badge/语言-中文-red) [![English](https://img.shields.io/badge/Lang-English-blue)](./README.en.md) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+![中文](https://img.shields.io/badge/语言-中文-red) [![English](https://img.shields.io/badge/Lang-English-blue)](./README.en.md) [![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](./LICENSE)
 
 # 个人网站后台控制台 (Personal Website Admin)
 
@@ -61,7 +61,7 @@
 ├── tsconfig.app.json            # 前端应用 TS 配置
 ├── tsconfig.node.json           # Node 端 TS 配置
 ├── vite.config.ts               # Vite 构建配置
-└── LICENSE                      # MIT 开源协议
+└── LICENSE                      # MIT + NO CLAUDE (MITNC-1.0)
 ```
 
 ## ⚙️ 环境要求
@@ -96,4 +96,4 @@
 
 ## 📄 开源协议
 
-本项目基于 [MIT License](./LICENSE) 开源。版权所有 (c) 2026 Junlin Wu (吴俊霖)。
+本项目采用 [MIT + NO CLAUDE (MITNC-1.0)](./LICENSE) 许可协议。版权所有 (c) 2026 Junlin Wu (吴俊霖)。
